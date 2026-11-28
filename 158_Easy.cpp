@@ -1,31 +1,29 @@
 #include<iostream>
 using namespace std;
 
-// 2124. Check if All A's Appears Before All B's
+// 3360. Stone Removal Game
 
 /***************
-Given a string s consisting of only the characters 'a' and 'b', return true if every 'a' appears before every 'b' in the string. 
-Otherwise, return false.
+Alice and Bob are playing a game where they take turns removing stones from a pile, with Alice going first.
+
+Alice starts by removing exactly 10 stones on her first turn.
+For each subsequent turn, each player removes exactly 1 fewer stone than the previous opponent.
+The player who cannot make a move loses the game.
+
+Given a positive integer n, return true if Alice wins the game and false otherwise.
 
 Example 1:
-Input: s = "aaabbb"
+Input: n = 12
 Output: true
 Explanation:
-The 'a's are at indices 0, 1, and 2, while the 'b's are at indices 3, 4, and 5.
-Hence, every 'a' appears before every 'b' and we return true.
+Alice removes 10 stones on her first turn, leaving 2 stones for Bob.
+Bob cannot remove 9 stones, so Alice wins.
 
 Example 2:
-Input: s = "abab"
+Input: n = 1
 Output: false
 Explanation:
-There is an 'a' at index 2 and a 'b' at index 1.
-Hence, not every 'a' appears before every 'b' and we return false.
-
-Example 3:
-Input: s = "bbb"
-Output: true
-Explanation:
-There are no 'a's, hence, every 'a' appears before every 'b' and we return true.
+Alice cannot remove 10 stones, so Alice loses.
 ***************/
 
 
