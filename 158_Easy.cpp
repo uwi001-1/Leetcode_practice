@@ -29,16 +29,24 @@ Alice cannot remove 10 stones, so Alice loses.
 
 class Solution {
 public:
-    bool checkString(string s) 
+    bool canAliceWin(int n) 
     {
-        for(int i = 0; i < s.size()-1; i++)
-        {
-            if(s[i] == 'b')
-            {
-                if(s[i+1] == 'a') return false;
-            }
-        }    
+        int take = 10;
 
-        return true;
+        bool Alice = false;
+
+        if(n < 10) return false;
+
+        while(true)
+        {
+            if(n < take) return Alice;
+            
+            n = n - take;
+
+            if(Alice) Alice = false;
+            else Alice = true;
+
+            take--;
+        }    
     }
 };
