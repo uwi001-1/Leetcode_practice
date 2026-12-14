@@ -33,24 +33,18 @@ Therefore, no valid index exists, so the answer is -1.
 
 class Solution {
 public:
-    bool canAliceWin(int n) 
+    int firstMatchingIndex(string s) 
     {
-        int take = 10;
+        int index = 0; 
 
-        bool Alice = false;
-
-        if(n < 10) return false;
-
-        while(true)
+        for(int i = s.size()-1; i > index; i--)
         {
-            if(n < take) return Alice;
-            
-            n = n - take;
-
-            if(Alice) Alice = false;
-            else Alice = true;
-
-            take--;
+            if(s[index] == s[i]) return index;
+            index++;
         }    
+
+        if(s.size() % 2 == 1) return s.size()/2;
+        
+        return -1;
     }
 };
