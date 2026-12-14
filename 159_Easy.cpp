@@ -1,29 +1,33 @@
 #include<iostream>
 using namespace std;
 
-// 3360. Stone Removal Game
+// 3884. First Matching Character From Both Ends
 
 /***************
-Alice and Bob are playing a game where they take turns removing stones from a pile, with Alice going first.
-
-Alice starts by removing exactly 10 stones on her first turn.
-For each subsequent turn, each player removes exactly 1 fewer stone than the previous opponent.
-The player who cannot make a move loses the game.
-
-Given a positive integer n, return true if Alice wins the game and false otherwise.
+You are given a string s of length n consisting of lowercase English letters.
+Return the smallest index i such that s[i] == s[n - i - 1].
+If no such index exists, return -1.
 
 Example 1:
-Input: n = 12
-Output: true
+Input: s = "abcacbd"
+Output: 1
 Explanation:
-Alice removes 10 stones on her first turn, leaving 2 stones for Bob.
-Bob cannot remove 9 stones, so Alice wins.
+At index i = 1, s[1] and s[5] are both 'b'.
+No smaller index satisfies the condition, so the answer is 1.
 
 Example 2:
-Input: n = 1
-Output: false
+Input: s = "abc"
+Output: 1
 Explanation:
-Alice cannot remove 10 stones, so Alice loses.
+​​​​​​​At index i = 1, the two compared positions coincide, so both characters are 'b'.
+No smaller index satisfies the condition, so the answer is 1.
+
+Example 3:
+Input: s = "abcdab"
+Output: -1
+Explanation:
+​​​​​​​For every index i, the characters at positions i and n - i - 1 are different.
+Therefore, no valid index exists, so the answer is -1.
 ***************/
 
 
