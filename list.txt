@@ -156,7 +156,8 @@
 156. EASY -> 2243. Calculate Digit Sum of a String
 157. EASY -> 2124. Check if All A's Appears Before All B's
 158. EASY -> 3360. Stone Removal Game
-159. 
+159. EASY -> 
+160. 
 
 
 
