@@ -24,18 +24,20 @@ It is impossible to make s using a prefix of arr.
 
 class Solution {
 public:
-    int firstMatchingIndex(string s) 
+    bool isPrefixString(string s, vector<string>& words) 
     {
-        int index = 0; 
+        int j = 0;
 
-        for(int i = s.size()-1; i > index; i--)
+        for (string word : words) 
         {
-            if(s[index] == s[i]) return index;
-            index++;
-        }    
+            for (char letter : word) 
+            {
+                if(letter == s[j]) j++;
+                else return false; 
+            }
+            if(j == s.size()) return true;
+        }
 
-        if(s.size() % 2 == 1) return s.size()/2;
-        
-        return -1;
+        return false;
     }
 };
