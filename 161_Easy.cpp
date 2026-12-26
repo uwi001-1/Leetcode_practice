@@ -35,20 +35,16 @@ Explanation: The digits are replaced as follows:
 
 class Solution {
 public:
-    bool isPrefixString(string s, vector<string>& words) 
+    string replaceDigits(string s) 
     {
-        int j = 0;
-
-        for (string word : words) 
+        for(int i = 1; i < s.size(); i += 2)
         {
-            for (char letter : word) 
-            {
-                if(letter == s[j]) j++;
-                else return false; 
-            }
-            if(j == s.size()) return true;
-        }
+            char c = s[i-1];
+            char next = c + (s[i] - '0');
 
-        return false;
+            s[i] = next;
+        }    
+
+        return s;
     }
 };
