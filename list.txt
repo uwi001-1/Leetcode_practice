@@ -157,7 +157,8 @@
 157. EASY -> 2124. Check if All A's Appears Before All B's
 158. EASY -> 3360. Stone Removal Game
 159. EASY -> 3884. First Matching Character From Both Ends
-160. 
+160. EASY -> 
+161. 
 
 
 
