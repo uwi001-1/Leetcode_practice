@@ -16,10 +16,10 @@ Started: March 2026
 
 | Difficulty | Solved |
 |------------|---------|
-| Easy       | 89 |
+| Easy       | 90 |
 | Medium     | 64 |
 | Hard       | 7 |
-| Total      | 160 |
+| Total      | 161 |
 
 ---
 
