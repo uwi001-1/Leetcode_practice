@@ -1,35 +1,29 @@
 #include<iostream>
 using namespace std;
 
-// 1844. Replace All Digits with Characters
+// 278. First Bad Version
 
 /***************
-You are given a 0-indexed string s that has lowercase English letters in its even indices and digits in its odd indices.
+You are a product manager and currently leading a team to develop a new product. Unfortunately, the latest version of your product fails the quality check. 
+Since each version is developed based on the previous version, all the versions after a bad version are also bad.
 
-You must perform an operation shift(c, x), where c is a character and x is a digit, that returns the xth character after c.
+Suppose you have n versions [1, 2, ..., n] and you want to find out the first bad one, which causes all the following ones to be bad.
 
-For example, shift('a', 5) = 'f' and shift('x', 0) = 'x'.
-For every odd index i, you want to replace the digit s[i] with the result of the shift(s[i-1], s[i]) operation.
-
-Return s after replacing all digits. It is guaranteed that shift(s[i-1], s[i]) will never exceed 'z'.
-Note that shift(c, x) is not a preloaded function, but an operation to be implemented as part of the solution.
+You are given an API bool isBadVersion(version) which returns whether version is bad. Implement a function to find the first bad version. 
+You should minimize the number of calls to the API.
 
 Example 1:
-Input: s = "a1c1e1"
-Output: "abcdef"
-Explanation: The digits are replaced as follows:
-- s[1] -> shift('a',1) = 'b'
-- s[3] -> shift('c',1) = 'd'
-- s[5] -> shift('e',1) = 'f'
+Input: n = 5, bad = 4
+Output: 4
+Explanation:
+call isBadVersion(3) -> false
+call isBadVersion(5) -> true
+call isBadVersion(4) -> true
+Then 4 is the first bad version.
 
 Example 2:
-Input: s = "a1b2c3d4e"
-Output: "abbdcfdhe"
-Explanation: The digits are replaced as follows:
-- s[1] -> shift('a',1) = 'b'
-- s[3] -> shift('b',2) = 'd'
-- s[5] -> shift('c',3) = 'f'
-- s[7] -> shift('d',4) = 'h'
+Input: n = 1, bad = 1
+Output: 1
 ***************/
 
 
