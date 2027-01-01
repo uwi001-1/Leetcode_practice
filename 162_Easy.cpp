@@ -27,18 +27,25 @@ Output: 1
 ***************/
 
 
+// The API isBadVersion is defined for you.
+// bool isBadVersion(int version);
+
 class Solution {
+// Binary Search as the first bad one, cause the following ones to be bad.
 public:
-    string replaceDigits(string s) 
+    int firstBadVersion(int n) 
     {
-        for(int i = 1; i < s.size(); i += 2)
+        int low = 1;
+        int high = n;
+
+        while (low <= high)
         {
-            char c = s[i-1];
-            char next = c + (s[i] - '0');
+            int mid = low + (high - low) / 2;
 
-            s[i] = next;
-        }    
+            // if(isBadVersion(mid) == true) high = mid - 1;
+            // else low = mid + 1;
+        }
 
-        return s;
+        return low;
     }
 };
